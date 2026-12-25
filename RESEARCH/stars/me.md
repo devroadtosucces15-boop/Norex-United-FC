@@ -5,6 +5,6 @@
 
 | Repo | Description | Language | Updated |
 |---|---|---|---|
-| [devroadtosucces15-boop/Phoenix-Fire](https://github.com/devroadtosucces15-boop/Phoenix-Fire) | – | HTML | 2026-12-24 |
+| [devroadtosucces15-boop/Phoenix-Fire](https://github.com/devroadtosucces15-boop/Phoenix-Fire) | – | HTML | 2026-12-25 |
 | [DovAmir/awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) | A curated list of software and architecture related design patterns. | – | 2026-12-23 |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work | TypeScript | 2026-12-24 |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work | TypeScript | 2026-12-25 |
